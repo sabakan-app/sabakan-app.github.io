@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["39Z5P96C93.com.sabakan.chiaru"],
+        "components": [
+          { "/": "/chiaru/i/*", "comment": "招待のリンク" },
+          { "/": "/chiaru/c/*", "comment": "サークルのリンク" }
+        ]
+      }
+    ]
+  }
+}
